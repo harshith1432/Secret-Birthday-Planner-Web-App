@@ -1,5 +1,7 @@
 # Secret Birthday Planner 🎉 🤫
 
+[![CI](https://github.com/harshith1432/Secret-Birthday-Planner-Web-App/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/Secret-Birthday-Planner-Web-App/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 A premium, full-stack web application designed for planning perfect surprise birthday parties. It combines smart discovery, collaborative group planning, and secure access to ensure the surprise remains a secret!
 
 ## 🌟 Visual Showcase
